@@ -1,0 +1,25 @@
+package parcial01;
+public class p005_OperacuionesMatematicas {
+        public static void main(String[] args) {
+        float x, y, suma, resta, multi, divi, modu, pot;
+
+        x= 10.5f;
+        y= 2.5f;
+
+
+        suma = x+y;
+        resta = x-y;
+        multi = x*y;
+        divi = x/y;
+        modu = x%y;
+        pot  = (float) Math.pow(x,y);
+        
+        
+        System.out.printf("\nLa suma de %.2f + %.2f es = %.2f", x,y,suma);
+        System.out.printf("\nLa resta de %.2f + %.2f es = %.2f", x,y,resta);
+        System.out.printf("\nLa multiplicacion de %.2f + %.2f es = %.2f", x,y,multi);
+        System.out.printf("\nLa divicion de %.2f + %.2f es = %.2f", x,y,divi);
+        System.out.printf("\nel modulo de %.2f + %.2f es = %.2f", x,y,modu);
+        System.out.printf("\nLa potencia de %.2f + %.2f es = %.2f", x,y,pot);
+    }
+}

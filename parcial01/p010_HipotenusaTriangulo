@@ -1,0 +1,17 @@
+package parcial01;
+import java.util.Scanner;
+public class p010_HipotenusaTriangulo {
+    public static void main(String[] args) {
+
+        System.out.println("\033[H\033[2J\033[3J");
+        float lado1, lado2, hipotenusa;
+
+        Scanner obj = new Scanner(System.in);
+        System.out.println("Dame el valor del lado 1: "); lado1 = obj.nextFloat(); 
+        System.out.println("Dame el valor del lado 2: "); lado2 = obj.nextFloat(); 
+
+        hipotenusa = (float) Math.sqrt((lado1 * lado1 )+ (lado2 * lado2));
+
+        System.out.println("La hipotenuza del triangulo es :"+ hipotenusa );
+    }
+}

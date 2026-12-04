@@ -1,0 +1,21 @@
+package parcial01;
+import java.util.Scanner;
+
+public class p009_DividirEnCifras {
+    public static void main(String[] args) {
+        int num, unidades, decenas, centenas;
+
+        System.out.println("Dame un numero entero de 3 cifras : ");
+
+        num = new Scanner(System.in).nextInt();
+
+        centenas = num / 100;
+        decenas = (num - centenas *100)/10;
+        unidades = (num -(centenas * 100 + decenas * 10));
+
+        System.out.println("El numero introducido fue : "+ num);
+        System.out.println("Centenas : "+ centenas);
+        System.out.println("Decenas : "+ decenas);
+        System.err.println("Unidades : " + unidades);
+    }
+}

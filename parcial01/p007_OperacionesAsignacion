@@ -1,0 +1,23 @@
+package parcial01;
+// Demostrar el uso de los operadores de asignacion
+
+import java.util.Scanner;
+
+public class p007_OperacionesAsignacion {
+    public static void main(String[] args) {
+            System.out.print("\033[H\033[2J"); System.out.flush();
+
+        System.out.println("Ejemplo de uso de los operadores de asignacion e incrementacion");
+        System.out.print("Dame un numero entero: ");
+        float num = new Scanner(System.in).nextInt();
+
+        System.out.printf("\nEl valor original es : %.2f", num);
+        System.out.printf("\nIncremento en 1  : %.2f", ++num);
+        System.out.printf("\nSumar 80  : %.2f", num+=80);
+        System.out.printf("\nRestar 35  : %.2f", num-=35);
+        System.out.printf("\nMultiplicar por 15  : %,.2f", num*=15);
+        System.out.printf("\nDividir entre 4  : %.2f", num/=4);
+        System.out.printf("\nDecrementar en 1  : %.2f", --num);
+        
+    }
+}

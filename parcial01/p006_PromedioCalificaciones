@@ -1,0 +1,25 @@
+package parcial01;
+// Calcula la suma y el promedio de 3 calificaciones, asi como la mayor y la menor
+
+import java.util.Scanner;
+
+public class p006_PromedioCalificaciones {
+    public static void main(String[] args) {
+        float c1,c2,c3, suma, promedio, mayor, menor;
+        Scanner obj = new Scanner(System.in);
+        System.out.println("Calculando el promedio de 3 calificaciones");
+        System.out.println("Dame la primera califiacion :"); c1 = obj.nextFloat();
+        System.out.println("Dame la segunda califiacion :"); c2 = obj.nextFloat();
+        System.out.println("Dame la tercera califiacion :"); c3 = obj.nextFloat();
+
+        suma = c1+c2+c3;
+        promedio = suma/3;
+        mayor = Math.max(Math.max(c1, c2),c3);
+        menor = Math.min(Math.min(c1, c2),c3);
+        System.out.printf("\nLas calificaciones son: %.2f, %.2f, %.2f", c1,c2,c3);
+        System.out.printf("\nLa suma es = %.2f", suma);
+        System.out.printf("\nEl promedio es = %.2f", promedio);
+        System.out.printf("\n la califiacion mayor es = %.2f", mayor );
+        System.out.printf("\n la califiacion menor es = %.2f", menor );
+    }
+}

@@ -1,4 +1,4 @@
-package p115_SegundoExamenParcia;
+package p115_examensegundoparcial;
 
 /**
  * Subclase: CamionCarga

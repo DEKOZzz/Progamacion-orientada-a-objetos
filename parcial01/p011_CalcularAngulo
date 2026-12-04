@@ -1,0 +1,19 @@
+package parcial01;
+import java.util.Scanner;
+
+public class p011_CalcularAngulo {
+    public static void main(String[] args) {
+        System.out.println("\033[H\033[2J\033[3J");
+
+        float angulo1, angulo2, angulo3;
+
+        Scanner obj = new Scanner(System.in);
+
+        System.out.println("Dame el primer angulo del triangulo: "); angulo1 = obj.nextFloat();
+        System.out.println("Dame el segudno angulo del triangulo: "); angulo2 = obj.nextFloat();
+
+        angulo3 = 180-(angulo1 + angulo2);
+
+        System.out.println("El tercer angulo es : "+ angulo3);
+    }
+}

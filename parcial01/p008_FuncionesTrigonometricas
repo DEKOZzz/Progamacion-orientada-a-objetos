@@ -1,0 +1,17 @@
+package parcial01;
+import java.util.Scanner;
+
+public class p008_FuncionesTrigonometricas {
+public static void main(String[] args) {
+
+    System.out.println("Dame un angulo en grados: ");
+    double angulog = new Scanner(System.in).nextDouble();
+    double angulor = Math.toRadians(angulog);
+
+    double sen = Math.sin(angulor);
+    double cos = Math.cos(angulor);
+    double tan = Math.tan(angulor);
+
+    System.out.println(String.format("El angulo en radianes es: %.2f,\n el seno es: %.2f,\n el coseno es: %.2f,\n la tanguente es: %.2f  ", angulor,sen,cos,tan));
+}
+}

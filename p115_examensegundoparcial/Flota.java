@@ -1,4 +1,4 @@
-package p115_SegundoExamenParcia;
+package p115_examensegundoparcial;
 
 import java.util.ArrayList;
 import java.util.List;

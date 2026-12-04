@@ -1,0 +1,31 @@
+package parcial01;
+import java.util.Scanner;
+
+public class p004_PagaTrabajador {
+    public static void main(String[] args) {
+        String nombre;
+        int horas;
+        double paga, pagabruta, tasa = 0.03, impuesto, paganeta;
+
+        Scanner obj = new Scanner(System.in);
+        System.out.println("Calculando la paga de un trabajador");
+
+        //Entrada
+
+        System.out.println("Nombre  : "); nombre = obj.nextLine();
+        System.out.println("horas "); horas = obj.nextInt();
+        System.out.println("paga "); paga = obj.nextDouble();
+
+        //calculas 
+        pagabruta = horas * paga;
+        impuesto= pagabruta*tasa;
+        paganeta = pagabruta-impuesto;
+
+        //salida
+        System.out.println("\nResumen de pagos \n");
+        System.out.println(String.format("El trabajador %s trabajo %d horas, a una paga de %.2f pesos la hora, tasa de impuesto %.2f", nombre,horas,paga,tasa));
+        System.out.println(String.format("paga Bruta = %.2f", pagabruta));
+        System.out.println(String.format("Impuesto. = %.2f", impuesto));
+        System.out.println(String.format("paga neta = %.2f", paganeta));
+    }
+}
